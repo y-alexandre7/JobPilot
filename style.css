@@ -1,0 +1,433 @@
+/*Basics*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat';
+}
+
+
+/*body*/
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    background-image: url("background.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attatchment: fixed;
+    background-size: cover;
+}
+
+/*websiteDetailSection*/
+#websiteDetailSection{
+    width: 64.9vw;
+    height: 100vh;
+    position: relative;
+}
+
+
+/*websiteTLogoSect*/
+#websiteTLogoSect{
+    width: 19vw;
+    padding-left: 1vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    transform: translateX(1vw);
+}
+
+#websiteLogo{
+    width: 2.4vw;
+    height: 2.2vw;
+}
+
+#websiteTitle{
+    width: 16vw;
+    height: 8vh;
+    padding-left: 1vw;
+    display: flex;
+    align-items: center;
+}
+
+/*quoteSection*/
+#quoteSection{
+    width: 25vw;
+    position: absolute;
+    transform: translate(2vw, 50vh);
+}
+
+#quotationMark{
+    width: 6vw;
+    height: 6vw;
+    font-size: 2vw;
+}
+
+#theQuote{
+    width: 24vw;
+    padding-left: 1vw;
+    font-size: 1.5vw;
+    font-family:'Arial', sans serif;
+}
+
+/*decorativeLine*/
+#decorativeLine{
+    width: 6vw;
+    border: 2px solid rgb(250, 100, 0);
+    position: absolute;
+    transform: translate(1vw, 1.5vh);
+}
+
+/*displayWrapper*/
+#displayWrapper{
+    width: 35vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-left: 0.1vw solid rgb(250, 100, 0);
+    position: relative;
+    overflow: hidden;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.8);
+}
+
+#displayWrapper #loginDisplay{
+    width: 30vw;
+    height: 75vh;
+    transition: .8s ease;
+}
+
+#displayWrapper.switch #loginDisplay{
+    transform: translateX(-40vw);
+}
+
+#loginTitle{
+    width: 30vw;
+    height: 6vh;
+    font-size: 5vh;
+    font-family: "Arial Black", sans-serif;
+    font-weight: 750;
+    display: flex;
+    align-items: center;
+}
+
+#loginSubTitle{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    color: rgb(250, 100, 0);
+    font-weight: 600;
+}
+
+.inputArea{
+    width: 30vw;
+    height: 12vh;
+}
+
+.inputATitle{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+}
+
+/*inputBox*/
+.inputBox{
+    width: 29vw;
+    height: 5vh;
+    padding-left: 1vw;
+    display: flex;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 1vh;
+}
+
+.loginInput{
+    width: 25vw;
+    height: 4vh;
+    padding-left: 1vw;
+    border: none;
+    outline: none;
+    background: none;
+}
+
+/*rememberForgot*/
+.rememberForgot{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#rememberMeSection{
+    width: 15vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+}
+
+#rememberCheckbox{
+    width: 1vw;
+    height: 5vh;
+    accent-color: rgb(250, 100, 0);
+}
+
+
+#remember{
+    width: 10vw;
+    padding-left: 1vw;
+}
+
+#forgotPassSection{
+    width: 15vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#forgotPassSection a{
+    color: black;
+    text-decoration: none;
+    transition: color .8s ease;
+}
+
+#forgotPassSection a:hover{
+    color: rgb(250, 100, 0);
+    transition: color .8s ease;
+    text-decoration: underline;
+}
+
+#loginButtonSection{
+    width: 30vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#loginButton{
+    width: 26vw;
+    height: 6vh;
+    background: rgb(250, 100, 0);
+    border: 2px solid rgb(230, 70, 0);
+    border-radius: 2vh;
+}
+
+#loginButton:hover{
+    background: rgb(230, 70, 0);
+}
+
+#loginOptionTitle{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2vh;
+}
+
+#loginOptionSection{
+    width: 30vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.loginOptionButton{
+    width: 9.5vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 3vh;
+    background: white;
+    box-shadow: -0.1vw 0.2vh 5px black;
+}
+
+.loginOptionButton:hover{
+    background: rgb(215, 215, 215);
+    box-shadow: -0.2vw 0.3vh 5px black;
+}
+
+.loginOptionButton p{
+    padding-left: 1vw;
+}
+
+#toRegisterSection{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#toRegisterSection p{
+    font-size: 2.5vh;
+}
+
+#registerLink{
+    padding-left: 1vw;
+    color: black;
+    text-decoration: none;
+    font-size: 2.5vh;
+    transition: color .8s ease;
+}
+
+#registerLink:hover{
+    transition: color .8s ease;
+    color: rgb(255, 100, 0);
+    text-decoration: underline;
+}
+
+#displayWrapper #registerDisplay{
+    width: 30vw;
+    height: 90vh;
+    position: absolute;
+    transform: translateX(40vw);
+}
+
+#displayWrapper.switch #registerDisplay{
+    transition: transform .8s ease;
+    transform: translateX(0);
+}
+
+#registerTitle{
+    width: 30vw;
+    height: 6vh;
+    font-size: 5vh;
+    font-family: "Arial Black", sans-serif;
+    font-weight: 750;
+    display: flex;
+    align-items: center;
+}
+
+#registerSubTitle{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    color: rgb(250, 100, 0);
+    font-weight: 600;
+}
+
+#iAgreeWStateSect{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#iAgreeCheckBox{
+    width: 1vw;
+    height: 5vh;
+    accent-color: rgb(250, 100, 0);
+}
+
+#agreeTextSection{
+    width: 27.5vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+}
+
+.agreeText{
+    font-size: 2.5vh;
+}
+
+#agreeText1{
+    width: 9vw;
+}
+
+#agreeText3{
+    width: 0.5vw;
+}
+
+#agreeLink{
+    width: 12vw;
+    text-decoration: none;
+    color: black;
+    font-size: 2.5vh;
+    transition: color .8s ease;
+}
+
+#agreeLink:hover{
+    transition: color .8s ease;
+    color: rgb(250, 100, 0);
+    text-decoration: underline;
+}
+
+#registerOptionTitle{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2vh;
+}
+
+#registerOptionSection{
+    width: 30vw;
+    height: 10vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.registerOptionButton{
+    width: 9.5vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 3vh;
+    background: white;
+    box-shadow: -0.1vw 0.2vh 5px black;
+}
+
+.registerOptionButton:hover{
+    background: rgb(215, 215, 215);
+    box-shadow: -0.2vw 0.3vh 5px black;
+}
+
+.registerOptionButton p{
+    padding-left: 1vw;
+}
+
+#toLoginSection{
+    width: 30vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#toLoginSection p{
+    font-size: 2.5vh;
+}
+
+#loginLink{
+    padding-left: 1vw;
+    color: black;
+    text-decoration: none;
+    font-size: 2.5vh;
+    transition: color .8s ease;
+}
+
+#loginLink:hover{
+    transition: color .8s ease;
+    color: rgb(255, 100, 0);
+    text-decoration: underline;
+}

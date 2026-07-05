@@ -1,0 +1,211 @@
+/*Basics*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat';
+}
+
+/*page*/
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#displayWrapper{
+    border: 1px solid black;
+    width: 40vw;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 3vh;
+    position: relative;
+}
+
+/*emailSection*/
+#displayWrapper #emailSection{
+    width: 35vw;
+    height: 45vh;
+}
+
+#emailSection h2{
+    width: 35vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#emailSection p{
+    width: 35vw;
+    height: 15vh;
+    color: rgb(250, 100, 0);
+}
+
+.inputArea{
+    width: 35vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inputBox{
+    width: 25vw;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 2vh;
+}
+
+#forPassEmailInput{
+    width: 21vw;
+    padding-left: 1vw;
+    border: none;
+    outline: none;
+}
+
+.buttonSection{
+    width: 35vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sendCodeBtn{
+    width: 25vw;
+    height: 5vh;
+    border: none;
+    border-radius: 2vh;
+    background: rgb(250, 100, 0);
+    transition: background .8s ease;
+}
+
+#sendCodeBtn:hover{
+    transition: background .8s ease;
+    background: rgb(230, 80, 0);
+}
+
+/*codeSection*/
+#displayWrapper #codeSection{
+    width: 35vw;
+    height: 55vh;
+    border: 1px solid black;
+}
+
+#codeSection h2{
+    width: 35vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#codeSection p{
+    width: 35vw;
+    height: 15vh;
+    color: rgb(250, 100, 0);
+}
+
+#codeVerifyInput{
+    width: 21vw;
+    padding-left: 1vw;
+    border: none;
+    outline: none;
+}
+
+#verifyCodeBtn{
+    width: 25vw;
+    height: 5vh;
+    border: none;
+    border-radius: 2vh;
+    background: rgb(250, 100, 0);
+    transition: background .8s ease;
+}
+
+#verifyCodeBtn:hover{
+    transition: background .8s ease;
+    background: rgb(230, 80, 0);
+}
+
+
+#codeErrorSect{
+    width: 35vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#codeErrorSect p{
+    width: 15vw;
+    height: 5vh;
+    display: flex;
+    align-items: center;
+    color: black;
+}
+
+#resendCodeLink{
+    color: black;
+    text-decoration: none;
+    transition: color .8s ease;
+}
+
+#resendCodeLink:hover{
+    transition: color .8s ease;
+    color: rgb(250, 100, 0);
+    text-decoration: underline;
+}
+
+/*changePasSection*/
+#changePasSection{
+    width: 45vw;
+    border: 1px solid black;
+}
+
+#changePasSection h2{
+    width: 45vw;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#changePasSection p{
+    width: 45vw;
+    height: 10vh;
+    
+}
+
+#changePasSection .inputArea{
+    width: 45vw;
+    height: 10vh;
+}
+
+#newPassInput{
+    width: 21vw;
+    padding-left: 1vw;
+    border: none;
+    outline: none;
+}
+
+#rePassInput{
+    width: 21vw;
+    padding-left: 1vw;
+    border: none;
+    outline: none;
+}
+
+/*verificationSection*/
+#verificationSection{
+    width: 45vw;
+    height: 20vh;
+}

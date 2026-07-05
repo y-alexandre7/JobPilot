@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="forgotPass.css">
+    </head>
+    <body>
+        <div id="displayWrapper">
+
+            <!--emailSection-->
+            <div id="emailSection">
+                
+                <h2>Forgot Your Password?</h2>
+                
+                <p>If your forgot your password enter the email  of the account so that we can send code. This will allow to you to change your password.</p>
+                
+                <div class="inputArea">
+                    <div class="inputBox">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input id="forPassEmailInput" type="mail" placeholder="Enter your email">
+                    </div>
+                </div>
+                
+                <div class="buttonSection">
+                    <button id="sendCodeBtn">Send Code</button>
+                </div>
+                
+            </div>
+
+            <!--codeSection-->
+            <div id="codeSection">
+                
+                <h2>Enter your code</h2>
+                
+                <p>Enter your given code to verify your authenticity. This way we know that you are who you claim to be.</p>
+
+                <!--inputArea-->
+                <div class="inputArea">
+                    <!--inputBox-->
+                    <div class="inputBox">
+                        <i class="fa-solid fa-id-badge"></i>
+                        <input id="codeVerifyInput" type="mail" placeholder="Enter your email">
+                    </div>
+                </div>
+
+                <!--buttonSection-->
+                <div class="buttonSection">
+                    <button id="verifyCodeBtn">Verify Code</button>
+                </div>
+
+                <!--codeErrorSect-->
+                <div id="codeErrorSect">
+                    <p>Didn't recieve the code?</p>
+                    <a id="resendCodeLink" href="#">Resend Code</a>
+                </div>
+            </div>
+
+            <!--changePasSection-->
+            <div id="changePasSection">
+                
+                <h2>Change your password</h2>
+
+                <p>Enter your new and memorable password in both inputs.</p>
+
+                <div class="inputArea">
+                    <div class="inputBox">
+                        <i class="fa-solid fa-lock"></i>
+                        <input id="newPassInput" type="password" placeholder="Enter your new password">
+                    </div>
+                </div>
+
+                <div class="inputArea">
+                    <div class="inputBox">
+                        <i class="fa-solid fa-lock"></i>
+                        <input id="rePassInput" type="password" placeholder="Re-enter your new password">
+                    </div>
+                </div>
+
+                <div id="verificationSection">
+
+                    <div id="layer1">
+                        <!--checkListItem-->
+                        <div class="checkListItem">
+                            <input id="matchCheckItem" type="radio">
+                            <p id="matchCheckText">These passwords match</p>
+                        </div>
+
+                        <!--checkListItem-->
+                        <div class="checkListItem">
+                            <input id="letCountCheckItem" type="radio">
+                            <p id="lengthCheckText">This pasword is atleast 8-10 letters long</p>
+                        </div>
+                    </div>
+
+
+                    <div id="layer2">
+                        <!--checkListItem-->
+                        <div class="checkListItem">
+                            <input id="strengthCheckItem" type="radio">
+                            <p id="strengthCheckText">This password is strong</p>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </div>
+        <script src="https://kit.fontawesome.com/cbd9f3e301.js" crossorigin="anonymous"></script>
+    </body>
+</html>
